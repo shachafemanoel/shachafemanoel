@@ -15,7 +15,7 @@ I turn messy operational processes into software people can rely on: workflows w
 | **[Grounded Job Agent](https://github.com/shachafemanoel/grounded-job-agent-portfolio)** | CV tailoring that only states what evidence supports | Retrieval per requirement, code-level grounding checks, evals: 0 unsupported claims, 95% gap recall |
 | **[Road Hazard Detection](https://github.com/shachafemanoel/Hazard-Detection-Web)** | Pothole and crack detection from a phone camera (team project) | YOLO in TF.js and Core ML, on-device inference, Firestore security rules with emulator tests, an offline-first iOS queue |
 
-Each repository explains the problem, the architecture, the decisions behind it and what was measured, and includes a demo that runs with fictional data.
+Each repository explains the problem, the architecture, the decisions behind it and what was measured, and includes a demo that runs with fictional data. OrdeX and TaxAI contain their full source code, including the iOS apps.
 
 ## How I work
 
