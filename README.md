@@ -10,10 +10,10 @@ I turn messy operational processes into software people can rely on: workflows w
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[OrdeX](https://github.com/shachafemanoel/ordex-portfolio)** | Order-management system for an installation business: intake to delivery | Next.js · PostgreSQL · BullMQ · WooCommerce/WhatsApp integrations. A state machine whose guards explain *why* an order can't move forward. [Demo](https://github.com/shachafemanoel/ordex-portfolio/tree/main/demo) |
-| **[TaxAI](https://github.com/shachafemanoel/taxai-portfolio)** | AI invoice processing and VAT reporting for Israeli freelancers | Genkit/Gemini Router → Worker → Critic extraction, a deterministic quality gate, a web app and an iOS app on one API. [Demo](https://github.com/shachafemanoel/taxai-portfolio/tree/main/demo) |
-| **[Grounded Job Agent](https://github.com/shachafemanoel/grounded-job-agent-portfolio)** | CV tailoring that only states what evidence supports | Retrieval per requirement, code-level grounding checks, evals: 0 unsupported claims, 95% gap recall |
-| **[Road Hazard Detection](https://github.com/shachafemanoel/Hazard-Detection-Web)** | Pothole and crack detection from a phone camera (team project) | YOLO in TF.js and Core ML, on-device inference, Firestore security rules with emulator tests, an offline-first iOS queue |
+| **[OrdeX](https://github.com/shachafemanoel/ordex-portfolio)** | Order-management system for an installation business: intake to delivery | Next.js · PostgreSQL · BullMQ · WooCommerce/WhatsApp integrations. A state machine whose guards explain *why* an order can't move forward. [Live demo](https://shachafemanoel.github.io/ordex-portfolio/demo/) |
+| **[TaxAI](https://github.com/shachafemanoel/taxai-portfolio)** | AI invoice processing and VAT reporting for Israeli freelancers | Genkit/Gemini Router → Worker → Critic extraction, a deterministic quality gate, a web app and an iOS app on one API. [Live demo](https://shachafemanoel.github.io/taxai-portfolio/demo/) |
+| **[Grounded Job Agent](https://github.com/shachafemanoel/grounded-job-agent-portfolio)** | CV tailoring that only states what evidence supports | Retrieval per requirement, code-level grounding checks, evals: 0 unsupported claims, 95% gap recall. [Live demo](https://shachafemanoel.github.io/grounded-job-agent-portfolio/demo/) |
+| **[Road Hazard Detection](https://github.com/shachafemanoel/Hazard-Detection-Web)** | Pothole and crack detection from a phone camera (team project) | YOLO in TF.js and Core ML, on-device inference, Firestore security rules with emulator tests, an offline-first iOS queue. [Live demo](https://shachafemanoel.github.io/Hazard-Detection-Web/demo/) |
 
 Each repository explains the problem, the architecture, the decisions behind it and what was measured, and includes a demo that runs with fictional data. OrdeX and TaxAI contain their full source code, including the iOS apps.
 
